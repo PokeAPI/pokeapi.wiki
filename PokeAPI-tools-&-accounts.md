@@ -4,8 +4,8 @@ The following tools/accounts are set up for use by PokeAPI:
 
 These are the tools/accounts that the 'current' team has access to, following [#350](https://github.com/PokeAPI/pokeapi/issues/350):
 
-- Version control: GitHub organization (https://github.com/PokeAPI)
-- Static site & DNS hosting: Netlify team (https://app.netlify.com/teams/pokeapi/ - requires login)
+- Version control: GitHub organization ([PokeAPI](https://github.com/PokeAPI))
+- Static site & DNS hosting: Netlify team ([PokeAPI](https://app.netlify.com/teams/pokeapi/) - requires login)
 - Docker container hosting: quay.io organization
 
 To arrange access to these tools/accounts, please chat to one of the GitHub organization admins.

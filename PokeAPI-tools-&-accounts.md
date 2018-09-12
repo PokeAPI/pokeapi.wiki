@@ -17,3 +17,4 @@ To arrange access to these tools/accounts, please chat to one of the GitHub orga
 - Slack workspace ([pokeapi](https://pokeapi.slack.com/) - or [get an invite here](https://pokeapi-slack-invite.herokuapp.com/) first!)
 - Heroku account/pokeapi-slack-invite Heroku app?
 - Docker Cloud/Hub organization? ([discussing here](https://github.com/orgs/PokeAPI/teams/contributors/discussions/3))
+- PokeAPI Twitter account ([@PokeAPI](https://twitter.com/pokeapi))

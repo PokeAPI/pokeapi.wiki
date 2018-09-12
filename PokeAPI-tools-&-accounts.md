@@ -13,7 +13,7 @@ To arrange access to these tools/accounts, please chat to one of the GitHub orga
 ### Pending transfer or finding out details
 
 - Domain registration (currently [pending a transfer from @phalt](https://github.com/PokeAPI/pokeapi/issues/353))
-- Cloudflare account
-- Slack workspace (https://pokeapi.slack.com/ - [get an invite here](https://pokeapi-slack-invite.herokuapp.com/))
+- Cloudflare account? (currently [pending a response from @phalt](https://github.com/PokeAPI/pokeapi/issues/353#issuecomment-419696960))
+- Slack workspace ([pokeapi](https://pokeapi.slack.com/) - or [get an invite here](https://pokeapi-slack-invite.herokuapp.com/) first!)
 - Heroku account/pokeapi-slack-invite Heroku app?
-- Docker Cloud/Hub organization? (https://github.com/orgs/PokeAPI/teams/contributors/discussions/3)
+- Docker Cloud/Hub organization? ([discussing here](https://github.com/orgs/PokeAPI/teams/contributors/discussions/3))

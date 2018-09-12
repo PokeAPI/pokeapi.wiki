@@ -18,3 +18,5 @@ To arrange access to these tools/accounts, please chat to one of the GitHub orga
 - Heroku account/pokeapi-slack-invite Heroku app?
 - Docker Cloud/Hub organization? ([discussing here](https://github.com/orgs/PokeAPI/teams/contributors/discussions/3))
 - PokeAPI Twitter account ([@PokeAPI](https://twitter.com/pokeapi))
+
+These accounts may still need to be transferred to the new team maintaining PokeAPI following [#350](https://github.com/PokeAPI/pokeapi/issues/350). This is currently generally being discussed in [#353](https://github.com/PokeAPI/pokeapi/issues/353).

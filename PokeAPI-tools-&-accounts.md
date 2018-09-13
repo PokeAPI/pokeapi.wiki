@@ -8,7 +8,7 @@ These are the tools/accounts that the 'current' team has access to, following [#
 - Static site & DNS hosting: Netlify team ([PokeAPI](https://app.netlify.com/teams/pokeapi/) - requires login)
 - Docker container hosting: quay.io organization
 
-To arrange access to these tools/accounts, please chat to one of the GitHub organization admins.
+To arrange access to these tools/accounts, please chat with one of the GitHub organization admins.
 
 ### Pending transfer or finding out details
 

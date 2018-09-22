@@ -6,7 +6,7 @@ These are the tools/accounts that the 'current' team has access to, following [#
 
 - Version control: GitHub organization ([PokeAPI](https://github.com/PokeAPI))
 - Static site & DNS hosting: Netlify team ([PokeAPI](https://app.netlify.com/teams/pokeapi/) - requires login)
-- Legacy hosting: Digital Ocean team([PokeAPI](https://cloud.digitalocean.com/account/team?i=99b8f5) - requires login)
+- Legacy hosting: Digital Ocean team ([PokeAPI](https://cloud.digitalocean.com/account/team?i=99b8f5) - requires login)
 - Docker container hosting: quay.io organization
 
 To arrange access to these tools/accounts, please chat with one of the GitHub organization admins.

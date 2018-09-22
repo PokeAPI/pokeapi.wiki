@@ -15,6 +15,7 @@ To arrange access to these tools/accounts, please chat with one of the GitHub or
 
 - Domain registration (currently [pending a transfer from @phalt](https://github.com/PokeAPI/pokeapi/issues/353))
 - Cloudflare account? (currently [pending a response from @phalt](https://github.com/PokeAPI/pokeapi/issues/353#issuecomment-419696960))
+- OpenCollective community? ([pokeapi](https://opencollective.com/pokeapi))
 - Slack workspace ([pokeapi](https://pokeapi.slack.com/) - or [get an invite here](https://pokeapi-slack-invite.herokuapp.com/) first!)
 - Heroku account/pokeapi-slack-invite Heroku app?
 - Docker Cloud/Hub organization? ([discussing here](https://github.com/orgs/PokeAPI/teams/contributors/discussions/3))
